@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f1e8">
+    <meta name="description" content="NESAS Pizza & Coffee — pizza dan kopi pilihan yang dibuat dengan penuh perhatian.">
+
+    <title>NESAS Pizza & Coffee</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        FRESHLY MADE WITH LOVE
+        <span>🍕 NESAS PIZZA & COFFEE</span>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+        <a href="#home" class="brand" aria-label="NESAS Pizza & Coffee - Home">
+            <span class="brand-mark">N</span>
+            <span>
+                NESAS
+                <small>PIZZA & COFFEE</small>
+            </span>
+        </a>
+
+        <nav id="mainNav" class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="cart-button" id="openCart" type="button" aria-label="Buka keranjang">
+                🛒 <span>Keranjang</span>
+                <b id="cartCount">0</b>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka navigasi">
+                ☰
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO NESAS</p>
+
+                <h1>
+                    A Slice Of
+                    <em>Happiness.</em>
+                </h1>
+
+                <p class="hero-copy">
+                    Nikmati kelezatan pizza dengan bahan pilihan
+                    berkualitas dan racikan spesial dari NESAS.
+                    Temukan juga minuman kopi yang cocok menemani harimu.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary">Explore Menu →</a>
+                    <a href="#about" class="text-link">Our Story</a>
+                </div>
+
+                <div class="hero-note">
+                    <span>★★★★★</span>
+                    <small>Made with fresh ingredients</small>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-circle"></div>
+
+               <img
+                   src="assets/nesas.jpeg"
+                   alt="Proses pembuatan pizza NESAS"
+                   class="hero-pizza"
+                >
+
+                <div class="floating-tag">
+                    <strong>100%</strong>
+                    <span>Fresh Made</span>
+                </div>
+
+                <div class="hero-sticker">
+                    FRESH
+                    <br>
+                    &amp; DELICIOUS
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="feature-strip" aria-label="Keunggulan NESAS">
+            <div>
+                <span>🍕</span>
+                <p>
+                    <b>Fresh Pizza</b>
+                    <small>Dibuat dengan bahan pilihan</small>
+                </p>
+            </div>
+
+            <div>
+                <span>☕</span>
+                <p>
+                    <b>NESAS Coffee</b>
+                    <small>Teman santai setiap hari</small>
+                </p>
+            </div>
+
+            <div>
+                <span>👩‍🍳</span>
+                <p>
+                    <b>Made With Care</b>
+                    <small>Dibuat dengan penuh perhatian</small>
+                </p>
+            </div>
+        </section>
+
+        <!-- MENU -->
+        <section class="section-pad" id="menu">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">OUR SPECIAL MENU</p>
+                    <h2>Choose Your <em>Favorite.</em></h2>
+                </div>
+
+                <p>
+                    Pilihan rasa spesial NESAS
+                    yang dibuat dengan bahan berkualitas.
+                </p>
+            </div>
+
+            <div class="menu-tools">
+                <div class="filters" id="filters">
+                    <button class="filter active" type="button" data-category="all">
+                        All
+                    </button>
+
+                    <button class="filter" type="button" data-category="pizza">
+                        Pizza
+                    </button>
+
+                    <button class="filter" type="button" data-category="coffee">
+                        Coffee
+                    </button>
+                </div>
+
+                <label class="search-box">
+                    🔍
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Cari menu..."
+                        aria-label="Cari menu"
+                    >
+                </label>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <!-- Produk dimasukkan otomatis oleh script.js -->
+            </div>
+        </section>
+
+        <!-- PROMO -->
+        <section class="promo-section">
+            <div class="promo-image">
+                <img
+                    src="assets/coffee-closeup.jpg"
+                    alt="Coffee NESAS"
+                >
+            </div>
+
+            <div class="promo-copy">
+                <p class="eyebrow">A PERFECT COMBINATION</p>
+
+                <h2>
+                    Pizza &amp; Coffee,
+                    <em>Better Together.</em>
+                </h2>
+
+                <p>
+                    Tidak hanya menyajikan pizza lezat,
+                    NESAS juga menghadirkan pilihan kopi
+                    yang cocok untuk menemani waktu santaimu.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section-pad about-section" id="about">
+            <div class="about-copy">
+                <p class="eyebrow">ABOUT NESAS</p>
+
+                <h2>
+                    Made With
+                    <em>Passion.</em>
+                </h2>
+
+                <p>
+                    NESAS merupakan produk kuliner yang menghadirkan
+                    pizza dan minuman kopi dengan bahan pilihan
+                    berkualitas.
+                </p>
+
+                <p>
+                    Setiap produk dibuat dengan penuh perhatian
+                    sebagai bentuk kreativitas, pembelajaran,
+                    dan pengalaman dalam dunia kuliner.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    Get In Touch →
+                </a>
+            </div>
+
+            <div class="about-photo">
+                <img
+                    src="assets/pizza-proses.jpeg"
+                    alt="Kegiatan pembuatan pizza NESAS"
+                >
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+            <p class="eyebrow">CONTACT US</p>
+
+            <h2>
+                Let's Order <em>Today!</em>
+            </h2>
+
+            <p>
+                Tertarik mencoba produk NESAS?
+                Hubungi kami melalui kontak berikut.
+            </p>
+
+            <div class="contact-links">
+                <a
+                    href="https://wa.me/6289676622624"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    WhatsApp
+                </a>
+
+                <a
+                    href="https://instagram.com/kuliner_smkn1setubekasi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Instagram
+                </a>
+            </div>
+
+            <p class="demo-note">
+                Pre-order paling lambat H-1 jam 15.00 WIB.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="brand footer-brand">
+            <span class="brand-mark">N</span>
+
+            <span>
+                NESAS
+                <small>PIZZA & COFFEE</small>
+            </span>
+        </a>
+
+        <p>
+            © <span id="year"></span> NESAS Pizza & Coffee.
+            All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <!-- CART OVERLAY -->
+    <div class="overlay" id="cartOverlay"></div>
+
+    <!-- CART DRAWER -->
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja">
+        <div class="drawer-head">
+            <div>
+                <p class="eyebrow">YOUR ORDER</p>
+                <h3>My Cart</h3>
+            </div>
+
+            <button
+                class="icon-button"
+                id="closeCart"
+                type="button"
+                aria-label="Tutup keranjang"
+            >
+                ✕
+            </button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">
+                Keranjangmu masih kosong 🍕
+            </p>
+        </div>
+
+        <div class="cart-bottom">
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="cartTotal">Rp0</strong>
+            </div>
+
+            <button
+                class="btn btn-primary checkout-btn"
+                id="checkoutBtn"
+                type="button"
+            >
+                Checkout via WhatsApp →
+            </button>
+
+            <small>
+                Pesanan akan dikonfirmasi melalui WhatsApp.
+            </small>
+        </div>
+    </aside>
+
+    <!-- CUSTOM PRODUCT MODAL -->
+    <div class="modal-backdrop" id="customModal">
+        <div class="custom-card" role="dialog" aria-modal="true" aria-labelledby="customName">
+
+            <button
+                class="icon-button modal-close"
+                id="closeModal"
+                type="button"
+                aria-label="Tutup pilihan menu"
+            >
+                ✕
+            </button>
+
+            <div class="custom-photo" id="customPhoto"></div>
+
+            <div class="custom-info">
+                <p class="eyebrow">MAKE IT YOURS</p>
+
+                <h3 id="customName">Nama Menu</h3>
+
+                <p id="customDescription">
+                    Deskripsi menu
+                </p>
+
+                <!-- PILIHAN UKURAN PIZZA -->
+                <div class="form-group" id="sizeField">
+                    <label class="field-label" for="sizeSelect">
+                        Pilih Ukuran
+                    </label>
+
+                    <select id="sizeSelect">
+                        <option value="0">
+                            Ekonomis - 18 cm
+                        </option>
+
+                        <option value="20000">
+                            Regular - 24 cm
+                        </option>
+                    </select>
+                </div>
+
+                <!-- PILIHAN TOPPING PIZZA / CUP KOPI -->
+                <div class="form-group" id="extraField">
+                    <label class="field-label" for="extraSelect">
+                        Extra Topping
+                    </label>
+
+                    <select id="extraSelect">
+                        <option value="0">
+                            Tanpa Extra Topping
+                        </option>
+
+                        <option value="8000">
+                            Mozzarella + Rp8.000
+                        </option>
+
+                        <option value="7000">
+                            Sosis + Rp7.000
+                        </option>
+
+                        <option value="6000">
+                            Keju + Rp6.000
+                        </option>
+
+                        <option value="5000">
+                            Saus Pizza + Rp5.000
+                        </option>
+                    </select>
+                </div>
+
+                <div class="modal-price-row">
+                    <strong id="customPrice">
+                        Rp24.900
+                    </strong>
+
+                    <button
+                        class="btn btn-primary"
+                        id="addCustom"
+                        type="button"
+                    >
+                        Add to Cart +
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        Berhasil ditambahkan!
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
